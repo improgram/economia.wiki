@@ -1,1 +1,2 @@
-Welcome to the economia wiki!
+[[https://improgram.github.io/economia|alt=economia certificados]]
+
